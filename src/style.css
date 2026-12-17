@@ -154,3 +154,45 @@
   -webkit-tap-highlight-color:transparent;
 }
 .story-read:focus-visible{border-bottom-color:#267fa5}
+
+/* Remove browser blue tap/focus boxes from reader engagement and modal controls */
+.story-engagement button,
+.articlemodal .article-engagement button,
+.articlemodal .close{
+  -webkit-tap-highlight-color:transparent;
+  outline:none!important;
+  box-shadow:none!important;
+}
+.story-engagement button:focus,
+.story-engagement button:focus-visible,
+.story-engagement button:active,
+.articlemodal .article-engagement button:focus,
+.articlemodal .article-engagement button:focus-visible,
+.articlemodal .article-engagement button:active,
+.articlemodal .close:focus,
+.articlemodal .close:focus-visible,
+.articlemodal .close:active{
+  outline:none!important;
+  box-shadow:none!important;
+  background:transparent!important;
+}
+.articlemodal .article-engagement .story-like{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:2px 0;
+  border:0;
+  color:inherit;
+  background:transparent!important;
+}
+.articlemodal .close{
+  position:absolute;
+  right:16px;
+  top:12px;
+  padding:0 6px!important;
+  border:0!important;
+  color:#345!important;
+  background:transparent!important;
+  font-size:30px!important;
+  line-height:1.2;
+}
