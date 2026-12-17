@@ -748,3 +748,71 @@ body.waa-dark footer .credits strong{
     background:linear-gradient(90deg,rgba(238,247,249,.40),rgba(238,247,249,.25))!important;
   }
 }
+
+
+/* WAA eMagazine footer — rich blue editorial finish */
+#root>footer,
+#root footer#about{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:linear-gradient(115deg,#102f43 0%,#15516d 52%,#167fa8 100%)!important;
+  border-top:4px solid #69c3df!important;
+  color:#f4fbff!important;
+  padding:48px 6%!important;
+  box-shadow:0 -8px 28px rgba(15,54,74,.08);
+}
+#root>footer:before,
+#root footer#about:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:340px;
+  height:340px;
+  right:8%;
+  top:-230px;
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:50%;
+  box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025);
+  pointer-events:none;
+}
+#root>footer .footerbrand b,
+#root>footer .footerbrand span,
+#root>footer .credits p,
+#root>footer .credits small,
+#root>footer .credits strong,
+#root footer#about .footerbrand b,
+#root footer#about .footerbrand span,
+#root footer#about .credits p,
+#root footer#about .credits small,
+#root footer#about .credits strong{
+  color:#f1f8fb!important;
+}
+#root>footer .footerbrand b,
+#root footer#about .footerbrand b{
+  font-size:18px;
+  letter-spacing:.14em;
+}
+#root>footer .footerbrand span,
+#root footer#about .footerbrand span{
+  color:#c5e5f0!important;
+  line-height:1.7;
+}
+#root>footer .credits small,
+#root footer#about .credits small{
+  color:#b8d8e5!important;
+}
+body.waa-dark #root>footer,
+body.waa-dark #root footer#about{
+  background:linear-gradient(115deg,#091c29 0%,#10364a 55%,#14516b 100%)!important;
+  border-top-color:#3b9cbd!important;
+}
+@media(max-width:600px){
+  #root>footer,
+  #root footer#about{
+    padding:34px 6%!important;
+    gap:20px;
+  }
+  #root>footer .credits,
+  #root footer#about .credits{text-align:left}
+}
