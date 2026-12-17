@@ -696,3 +696,21 @@ body.waa-dark .hero .sealinner{background:linear-gradient(#fffdf5,#fffdf5) paddi
 }
 .hero .seal-year{top:59%}
 @media(max-width:600px){.hero .seal-est{font-size:8px}}
+
+
+/* Keep EST. and the founding year together as one seal inscription */
+.hero .seal-est{top:44%;}
+.hero .seal-year{top:56%;}
+
+/* Soft fading grey footer */
+footer{
+  background:linear-gradient(110deg,#d7dadd 0%,#e7e9ea 48%,#f5f5f4 100%)!important;
+  border-top:1px solid #c5cbd0;
+  color:#263b46;
+}
+footer .footerbrand b,footer .footerbrand span,footer .credits p,footer .credits small{color:#344b56;}
+body.waa-dark footer{
+  background:linear-gradient(110deg,#303a40 0%,#424b50 52%,#596166 100%)!important;
+  border-top-color:#667178;
+}
+body.waa-dark footer .footerbrand b,body.waa-dark footer .footerbrand span,body.waa-dark footer .credits p,body.waa-dark footer .credits small{color:#f0f3f4;}
