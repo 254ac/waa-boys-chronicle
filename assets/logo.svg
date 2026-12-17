@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0878d1"/><stop offset="1" stop-color="#062c63"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe9a6"/><stop offset="1" stop-color="#d59b32"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#001b3c" flood-opacity=".45"/></filter>
+</defs>
+<rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+<circle cx="512" cy="440" r="326" fill="none" stroke="url(#gold)" stroke-width="22"/>
+<circle cx="512" cy="440" r="294" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="5"/>
+<g filter="url(#shadow)">
+ <path d="M242 330 Q374 278 506 344 L506 602 Q374 536 242 590 Z" fill="#fff" stroke="#e5b94e" stroke-width="14" stroke-linejoin="round"/>
+ <path d="M782 330 Q644 278 518 344 L518 602 Q650 536 782 590 Z" fill="#f4f8ff" stroke="#e5b94e" stroke-width="14" stroke-linejoin="round"/>
+ <path d="M512 346 V604" stroke="#d69c32" stroke-width="12"/>
+ <path d="M282 388 Q385 357 466 397 M282 444 Q385 413 466 453 M282 500 Q385 469 466 509 M742 388 Q639 357 558 397 M742 444 Q639 413 558 453 M742 500 Q639 469 558 509" fill="none" stroke="#1765a9" stroke-width="12" stroke-linecap="round"/>
+</g>
+<path d="M342 674 Q512 744 682 674" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+<text x="512" y="766" fill="#fff" font-family="Arial, sans-serif" font-size="92" font-weight="900" text-anchor="middle" letter-spacing="5">WAA</text>
+<text x="512" y="854" fill="#ffe4a0" font-family="Arial, sans-serif" font-size="54" font-weight="800" text-anchor="middle" letter-spacing="3">eMAGAZINE</text>
+</svg>
