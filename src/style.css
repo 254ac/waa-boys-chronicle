@@ -714,3 +714,37 @@ body.waa-dark footer{
   border-top-color:#667178;
 }
 body.waa-dark footer .footerbrand b,body.waa-dark footer .footerbrand span,body.waa-dark footer .credits p,body.waa-dark footer .credits small{color:#f0f3f4;}
+
+
+/* Final visual adjustment: neutral grey footer and a clearer hero photograph */
+footer{
+  background:#d9dddf!important;
+  border-top:1px solid #c2c9cc!important;
+  color:#263b46!important;
+}
+footer .footerbrand b,
+footer .footerbrand span,
+footer .credits p,
+footer .credits small,
+footer .credits strong{
+  color:#344b56!important;
+}
+body.waa-dark footer{
+  background:#424b50!important;
+  border-top-color:#667178!important;
+}
+body.waa-dark footer .footerbrand b,
+body.waa-dark footer .footerbrand span,
+body.waa-dark footer .credits p,
+body.waa-dark footer .credits small,
+body.waa-dark footer .credits strong{
+  color:#f0f3f4!important;
+}
+.hero:before{
+  background:linear-gradient(90deg,rgba(238,247,249,.40) 0%,rgba(238,247,249,.25) 52%,rgba(238,247,249,.10) 100%)!important;
+}
+@media(max-width:600px){
+  .hero:before{
+    background:linear-gradient(90deg,rgba(238,247,249,.40),rgba(238,247,249,.25))!important;
+  }
+}
