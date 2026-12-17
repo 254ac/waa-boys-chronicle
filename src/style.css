@@ -114,3 +114,30 @@
 .story-engagement button:hover .heart-icon{transform:scale(1.12)}
 .story-comments:hover .comment-icon{background:#8d9aa3}
 .story-comments:hover .comment-icon:after{border-top-color:#8d9aa3}
+
+
+/* Conversation drawer content and threaded reader comments */
+.conversation-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 14px;border-bottom:1px solid #e5edf1;padding-bottom:12px}
+.conversation-head h3{font:700 25px 'Playfair Display',serif;margin:0;color:#18384a}
+.conversation-head>span,.comment-author small{font-size:11px;color:#8a9aa3}
+.conversation-list{display:grid;gap:12px;margin-bottom:20px}
+.comment-thread{min-width:0}
+.comment-thread>.comment{background:#f2f8fb;border:1px solid #e1edf2;border-radius:9px;padding:14px 15px;margin:0}
+.comment-thread.is-reply{margin:9px 0 0 24px;padding-left:12px;border-left:2px solid #c8dce6}
+.comment-author{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.comment-author b{font-size:13px;color:#25485a}
+.comment-author small{font-size:10px}
+.comment-thread .comment>p{margin:10px 0 12px;white-space:pre-wrap;overflow-wrap:anywhere;color:#405966;font-size:13px;line-height:1.65}
+.comment-actions{display:flex;align-items:center;gap:14px}
+.comment-actions button{border:0;background:transparent;padding:3px 0;color:#71838d;font-size:11px;font-weight:700}
+.comment-actions button:first-child{color:#8798a1}
+.comment-actions button.comment-liked{color:#dc485b}
+.comment-actions button:hover{color:#167fa8}
+.conversation-empty{background:#f5f9fb;padding:18px;border-radius:8px;color:#80919a;font-size:13px;text-align:center}
+.conversation-form{display:grid;gap:10px;padding:16px;background:#f7fafc;border:1px solid #e2edf2;border-radius:9px}
+.conversation-form input,.conversation-form textarea{width:100%;min-width:0;padding:12px;border:1px solid #d6e3e9;border-radius:6px;background:white;color:#254354;font:13px 'DM Sans',sans-serif}
+.conversation-form textarea{min-height:90px;resize:vertical}
+.conversation-form>button{justify-self:start;background:#167fa8;color:white;border:0;border-radius:5px;padding:12px 18px;font-weight:700}
+.replying-to{display:flex;align-items:center;gap:5px;flex-wrap:wrap;color:#71838d;font-size:11px}
+.replying-to button{margin-left:auto;border:0;background:transparent;color:#167fa8;font-weight:700}
+@media(max-width:600px){.articlemodal{padding:22px 17px}.comment-thread.is-reply{margin-left:12px;padding-left:8px}}
