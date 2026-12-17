@@ -1,0 +1,8 @@
+{
+  "appId": "ke.waaboys.emagazine",
+  "appName": "WAA eMagazine",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
