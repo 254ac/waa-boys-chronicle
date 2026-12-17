@@ -604,3 +604,56 @@ footer{padding:32px 6%}.credits{text-align:left}
 .hero .sealinner h2{color:#183b50}
 .hero .sealinner span{color:#1682aa}
 body.waa-dark .hero .sealinner{background:linear-gradient(#fffdf5,#fffdf5) padding-box,conic-gradient(from 0deg,#e53935,#f57c00,#fdd835,#43a047,#039be5,#7e57c2,#e53935) border-box}
+
+
+/* Keep the complete school motto inside a clear, circular white centre */
+.hero .seal{
+  border-radius:50%;
+  background:
+    radial-gradient(circle, #fffdf5 0 70%, transparent 70.5%),
+    conic-gradient(from -18deg,#e53935 0deg 58deg,#f57c00 58deg 116deg,#fdd835 116deg 174deg,#43a047 174deg 232deg,#039be5 232deg 290deg,#7e57c2 290deg 360deg);
+}
+.hero .sealinner{
+  width:76%;
+  height:76%;
+  aspect-ratio:1;
+  flex:none;
+  border-radius:50%;
+  box-sizing:border-box;
+  padding:8%;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(3px,.6vw,8px);
+  background:#fffdf5;
+  border:3px solid rgba(255,255,255,.95);
+  box-shadow:0 2px 12px rgba(24,53,66,.14),inset 0 0 0 1px rgba(35,90,115,.12);
+}
+.hero .sealinner small,
+.hero .sealinner span{
+  display:block;
+  max-width:100%;
+  font-size:clamp(6px,.65vw,9px);
+  line-height:1.25;
+  letter-spacing:.12em;
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+.hero .sealinner h2{
+  max-width:100%;
+  margin:4px 0;
+  font-size:clamp(15px,2vw,25px);
+  line-height:1.08;
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+@media(max-width:900px){
+  .hero .sealinner{width:76%;height:76%;padding:7%}
+  .hero .sealinner h2{font-size:clamp(14px,2.5vw,20px)}
+}
+@media(max-width:600px){
+  .hero .sealinner{width:76%;height:76%;padding:6%}
+  .hero .sealinner small,.hero .sealinner span{font-size:6px;letter-spacing:.08em}
+  .hero .sealinner h2{font-size:15px;line-height:1.05}
+}
