@@ -99,3 +99,18 @@
 .story:hover .story-copy{background:#edf7fc;border-left-color:#167fa8}
 .story video.story-media{cursor:pointer}
 @media(max-width:600px){.story-copy{margin-right:8px;padding:18px 17px 20px}.story-copy h3{font-size:23px}}
+
+
+/* Compact engagement strip directly beneath each unframed story image/video */
+.story-engagement{display:flex;align-items:center;gap:19px;padding:10px 2px 13px;margin:0;color:#73828b}
+.story-engagement button{display:inline-flex;align-items:center;gap:7px;border:0;background:transparent;padding:2px 0;color:inherit;font:600 13px 'DM Sans',sans-serif;cursor:pointer}
+.story-engagement button:focus-visible{outline:2px solid #258ab5;outline-offset:4px;border-radius:3px}
+.heart-icon{font-size:22px;line-height:1;color:#2189c0;transition:color .16s ease,transform .16s ease}
+.story-like.is-liked .heart-icon{color:#e04455;transform:scale(1.08)}
+.story-like>span:last-child{color:#667985;font-variant-numeric:tabular-nums}
+.comment-icon{width:19px;height:15px;display:inline-grid;place-items:center;position:relative;border-radius:4px;background:#aeb8bf;color:#fff;font-size:9px;line-height:1}
+.comment-icon:after{content:'';position:absolute;left:4px;bottom:-4px;border-width:4px 4px 0 0;border-style:solid;border-color:#aeb8bf transparent transparent transparent}
+.story-comments>span:last-child{color:#87939b;font-variant-numeric:tabular-nums}
+.story-engagement button:hover .heart-icon{transform:scale(1.12)}
+.story-comments:hover .comment-icon{background:#8d9aa3}
+.story-comments:hover .comment-icon:after{border-top-color:#8d9aa3}
