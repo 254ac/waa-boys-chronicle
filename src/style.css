@@ -461,3 +461,31 @@ body.waa-dark .story-engagement button>span:last-child{color:#bdcbd1}
 body.waa-dark .empty{color:#c0d0d7}
 body.waa-dark .notice{background:#1b3544;color:#d9edf5}
 body.waa-dark footer{background:#091923}
+
+
+/* WAA BOYS eMagazine — school-blue public masthead */
+body > #root > header,
+#root > header{
+  background:#167fa8!important;
+  border-bottom:1px solid #116b90;
+  box-shadow:0 3px 18px rgba(10,55,78,.18);
+}
+#root > header .brand,
+#root > header .brand strong{
+  color:#fff;
+}
+#root > header .brand small{
+  color:#d9f2fc;
+}
+#root > header .school-badge-fallback{
+  border-color:#d9f2fc;
+  color:#fff;
+}
+#root > header .site-menu-toggle{
+  background:#fff;
+  border-color:#d9f2fc;
+  color:#176b8c;
+}
+body.waa-dark #root > header{
+  background:#126b90!important;
+}
