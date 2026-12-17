@@ -681,3 +681,18 @@ body.waa-dark .hero .sealinner{background:linear-gradient(#fffdf5,#fffdf5) paddi
 }
 @media(max-width:900px){.hero .seal-year{font-size:clamp(23px,3vw,32px)}}
 @media(max-width:600px){.hero .seal-year{font-size:25px}}
+
+
+/* EST label above the founding year in the circular school seal */
+.hero .seal-est{
+  position:absolute;
+  left:50%;
+  top:37%;
+  transform:translate(-50%,-50%);
+  color:#176f98;
+  font:800 clamp(8px,1vw,12px)/1 'DM Sans',Arial,sans-serif;
+  letter-spacing:.22em;
+  text-align:center;
+}
+.hero .seal-year{top:59%}
+@media(max-width:600px){.hero .seal-est{font-size:8px}}
