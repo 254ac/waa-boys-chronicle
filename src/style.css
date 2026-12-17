@@ -228,3 +228,41 @@ input[type="reset"]:active{
   outline:none!important;
   box-shadow:none!important;
 }
+
+
+/* Android/mobile: suppress the blue tap flash on story photos, videos and every nested media element */
+*,
+*::before,
+*::after{
+  -webkit-tap-highlight-color:transparent!important;
+}
+.story,
+.story-media,
+.story-media img,
+.story-media video,
+.media,
+.media img,
+.articlemodal img,
+.articlemodal video,
+.admin-preview-image,
+.admin-preview-image img{
+  -webkit-tap-highlight-color:transparent!important;
+  outline:none!important;
+  box-shadow:none!important;
+}
+.story:focus,
+.story:focus-visible,
+.story:active,
+.story-media:focus,
+.story-media:focus-visible,
+.story-media:active,
+.story-media img:focus,
+.story-media img:focus-visible,
+.story-media img:active,
+.story-media video:focus,
+.story-media video:focus-visible,
+.story-media video:active{
+  outline:none!important;
+  box-shadow:none!important;
+  background:transparent!important;
+}
