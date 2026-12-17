@@ -98,7 +98,7 @@ jobs:
               raise SystemExit("Could not find release build type inside buildTypes")
           signing_line = "            signingConfig signingConfigs.release"
           if signing_line not in source[release_start:]:
-              source = source[:release_start] + source[release_start:].replace(release_marker, release_marker + "\\n" + signing_line, 1)
+              source = source[:release_start] + source[release_start:].replace(release_marker, release_marker + "\n" + signing_line, 1)
           path.write_text(source)
           PY
 
