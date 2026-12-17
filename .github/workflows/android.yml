@@ -8,6 +8,7 @@ on:
     paths:
       - 'src/**'
       - 'public/**'
+      - 'assets/**'
       - 'package.json'
       - 'package-lock.json'
       - 'capacitor.config.json'
@@ -53,6 +54,9 @@ jobs:
 
       - name: Generate Android project
         run: npx cap add android
+
+      - name: Generate WAA app icon and splash screen
+        run: npx capacitor-assets generate --android --assetPath assets --iconBackgroundColor '#0757A6' --iconBackgroundColorDark '#063B73' --splashBackgroundColor '#0757A6' --splashBackgroundColorDark '#063B73'
 
       - name: Sync Capacitor
         run: npx cap sync android
