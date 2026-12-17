@@ -95,7 +95,7 @@
 .story-copy>small{display:block;margin:0 0 11px;color:#3185a6;letter-spacing:.18em;font-size:10px;font-weight:800}
 .story-copy h3{font:700 25px/1.2 'Playfair Display',serif;color:#18384a;margin:0 0 12px}
 .story-copy p{font-size:13px;line-height:1.75;color:#687b85;margin:0 0 17px}
-.story-copy>span{display:inline-block;color:#267fa5;font-size:11px;font-weight:700;letter-spacing:.04em;border-bottom:1px solid #9cc6d8;padding-bottom:4px}
+.story-read{display:inline-block;color:#267fa5;font:700 11px 'DM Sans',sans-serif;letter-spacing:.04em;border:0;border-bottom:1px solid #9cc6d8;background:transparent;padding:0 0 4px;cursor:pointer}.story-read:hover{color:#125f82;border-bottom-color:#125f82}
 .story:hover .story-copy{background:#edf7fc;border-left-color:#167fa8}
 .story video.story-media{cursor:pointer}
 @media(max-width:600px){.story-copy{margin-right:8px;padding:18px 17px 20px}.story-copy h3{font-size:23px}}
