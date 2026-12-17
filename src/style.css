@@ -1061,3 +1061,15 @@ body.waa-dark #root footer#about{
 .comment-thread.is-reply>.comment{background:#fff;border:1px solid #cfe2eb;border-radius:9px;padding:12px 14px;box-shadow:0 2px 8px rgba(24,69,91,.05)}
 .reply-label{margin-left:auto;padding:4px 7px;border-radius:20px;background:#e5f3f8;color:#167fa8;font-size:9px;font-weight:800;letter-spacing:.08em}
 @media(max-width:600px){.comment-thread.is-reply{margin-left:12px;padding-left:9px}.comment-avatar{width:29px;height:29px;flex-basis:29px}}
+
+
+/* Clear sender identity and distinct reply cards */
+.comment-author{justify-content:flex-start;align-items:center}
+.comment-avatar{width:32px;height:32px;flex:0 0 32px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(135deg,#167fa8,#45a6c8);color:#fff;font-size:13px;font-weight:800}
+.comment-author-details{display:grid;gap:3px;min-width:0}
+.comment-author-details b{font-size:13px;color:#183f54}
+.comment-author-details small{font-size:10px;color:#82939c}
+.comment-thread.is-reply{margin:10px 0 0 30px;padding:0 0 0 14px;border-left:3px solid #8fc5dc}
+.comment-thread.is-reply>.comment{background:#fff;border:1px solid #cfe2eb;border-radius:9px;padding:12px 14px;box-shadow:0 2px 8px rgba(24,69,91,.05)}
+.reply-label{margin-left:auto;padding:4px 7px;border-radius:20px;background:#e5f3f8;color:#167fa8;font-size:9px;font-weight:800;letter-spacing:.08em}
+@media(max-width:600px){.comment-thread.is-reply{margin-left:12px;padding-left:9px}.comment-avatar{width:29px;height:29px;flex-basis:29px}}
