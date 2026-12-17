@@ -196,3 +196,35 @@
   font-size:30px!important;
   line-height:1.2;
 }
+
+/* Disable the blue flash/shadow on every pressed control across the site */
+button,
+button *,
+a,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"]{
+  -webkit-tap-highlight-color:transparent!important;
+}
+button:focus,
+button:focus-visible,
+button:active,
+a:focus,
+a:focus-visible,
+a:active,
+[role="button"]:focus,
+[role="button"]:focus-visible,
+[role="button"]:active,
+input[type="button"]:focus,
+input[type="button"]:focus-visible,
+input[type="button"]:active,
+input[type="submit"]:focus,
+input[type="submit"]:focus-visible,
+input[type="submit"]:active,
+input[type="reset"]:focus,
+input[type="reset"]:focus-visible,
+input[type="reset"]:active{
+  outline:none!important;
+  box-shadow:none!important;
+}
