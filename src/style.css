@@ -972,3 +972,80 @@ body.waa-dark #root footer#about{
 @media(prefers-reduced-motion:reduce){
   .loader>div>b,.loader>div:before,.pulse:before{animation:none!important}
 }
+
+
+/* eMagazine loading screen: an animated front page, not a generic sound visualizer */
+.loader{
+  background:radial-gradient(circle at 50% 42%,#ffffff 0%,#f0f8fc 48%,#dceef6 100%)!important;
+  overflow:hidden;
+}
+.loader>div.news-loader{
+  display:flex;
+  align-items:center;
+  flex-direction:column;
+  min-width:0;
+  width:min(340px,88vw);
+  padding:0;
+  color:#163b50;
+  font-size:initial;
+  font-weight:400;
+  letter-spacing:normal;
+  text-shadow:none;
+  animation:none;
+}
+.loader>div.news-loader:before,
+.loader>div.news-loader:after{display:none!important;content:none!important}
+.news-loader-kicker{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin-bottom:12px;
+  color:#54788a;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.2em;
+}
+.news-loader-kicker span{width:22px;height:1px;background:#e1a43a}
+.news-paper{
+  position:relative;
+  width:100%;
+  padding:17px 18px 13px;
+  background:#fffefa;
+  border:1px solid #d9e2e5;
+  border-top:5px solid #167fa8;
+  border-radius:3px;
+  text-align:left;
+  box-shadow:0 18px 38px rgba(20,62,83,.16);
+  transform-origin:center;
+  animation:news-paper-arrive 1.1s cubic-bezier(.2,.8,.2,1) both,news-paper-float 3s ease-in-out 1.1s infinite;
+}
+.news-paper-top{display:flex;align-items:baseline;justify-content:space-between;color:#123e57}
+.news-paper-top b{font:900 34px/.9 Georgia,serif;letter-spacing:-.07em}
+.news-paper-top span{font:900 11px/1 'DM Sans',sans-serif;letter-spacing:.22em;color:#167fa8}
+.news-paper-rule{height:3px;margin:10px 0 7px;background:linear-gradient(90deg,#e34c50 0 18%,#efa52e 18% 36%,#36a66b 36% 55%,#168fbd 55% 77%,#7957c8 77%)}
+.news-paper-tag{font-size:7px;font-weight:900;letter-spacing:.22em;color:#607b89}
+.news-paper-feature{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;align-items:stretch}
+.news-paper-photo{position:relative;min-height:96px;overflow:hidden;background:linear-gradient(145deg,#68b9d1,#dce9df 48%,#e5b65c)}
+.news-paper-photo:before{content:"";position:absolute;width:52px;height:52px;left:50%;top:13px;transform:translateX(-50%);border-radius:50%;background:rgba(255,255,255,.72);box-shadow:0 35px 0 12px rgba(27,91,91,.58)}
+.news-paper-photo i{position:absolute;bottom:0;width:50%;height:34px;background:#267d75;clip-path:polygon(0 100%,45% 0,100% 100%)}
+.news-paper-photo i:nth-child(1){left:0;background:#236b66}
+.news-paper-photo i:nth-child(2){left:35%;background:#398d72}
+.news-paper-photo i:nth-child(3){right:0;background:#1f5d67}
+.news-paper-headline{display:flex;flex-direction:column;justify-content:center;gap:4px}
+.news-paper-headline b{font:900 20px/.9 Georgia,serif;color:#143f56;letter-spacing:-.04em}
+.news-paper-headline b:nth-child(2){color:#167fa8}
+.news-paper-headline span{height:3px;background:#dce4e6;border-radius:3px}
+.news-paper-headline span:nth-last-child(1){width:65%}
+.news-paper-columns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:13px}
+.news-paper-columns i{height:22px;background:repeating-linear-gradient(to bottom,#cbd6da 0 2px,transparent 2px 5px)}
+.news-paper-foot{display:flex;justify-content:center;gap:7px;margin-top:12px;padding-top:8px;border-top:1px solid #e4e8e8;color:#6d8792;font-size:7px;font-weight:900;letter-spacing:.16em}
+.news-paper-foot span{color:#e49c32}
+.news-loader-status{display:flex;align-items:center;gap:8px;margin-top:19px;color:#245c76;font-size:9px;font-weight:900;letter-spacing:.2em}
+.news-live-dot{width:7px;height:7px;border-radius:50%;background:#e34c50;box-shadow:0 0 0 4px rgba(227,76,80,.13);animation:news-live 1.2s ease-in-out infinite}
+.news-loader-track{width:170px;height:3px;margin-top:10px;overflow:hidden;border-radius:5px;background:rgba(22,127,168,.15)}
+.news-loader-track i{display:block;width:38%;height:100%;border-radius:5px;background:linear-gradient(90deg,#e34c50,#efa52e,#36a66b,#168fbd,#7957c8);animation:news-progress 1.5s ease-in-out infinite}
+@keyframes news-paper-arrive{from{opacity:0;transform:translateY(18px) rotate(-3deg) scale(.94)}to{opacity:1;transform:translateY(0) rotate(0) scale(1)}}
+@keyframes news-paper-float{0%,100%{translate:0 0}50%{translate:0 -5px}}
+@keyframes news-progress{0%{transform:translateX(-110%)}100%{transform:translateX(380%)}}
+@keyframes news-live{0%,100%{opacity:1}50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.news-paper,.news-live-dot,.news-loader-track i{animation:none!important}}
