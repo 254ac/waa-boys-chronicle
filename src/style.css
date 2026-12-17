@@ -816,3 +816,98 @@ body.waa-dark #root footer#about{
   #root>footer .credits,
   #root footer#about .credits{text-align:left}
 }
+
+
+/* Signature AIR WAA loading experience — bold, energetic and school-branded */
+.loader{
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(35,151,195,.17),transparent 38%),
+    linear-gradient(145deg,#f7fcff 0%,#e7f5fb 48%,#d9edf5 100%);
+  overflow:hidden;
+}
+.loader>div{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  min-width:250px;
+  padding:34px 28px 26px;
+  color:#0d5273;
+  font-size:clamp(32px,7vw,48px);
+  font-weight:900;
+  letter-spacing:.19em;
+  text-shadow:0 3px 0 rgba(255,255,255,.85),0 8px 24px rgba(16,91,123,.13);
+  animation:waa-loader-float 2.4s ease-in-out infinite;
+}
+.loader>div:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:178px;
+  height:178px;
+  top:50%;
+  left:50%;
+  border:2px solid rgba(22,127,168,.18);
+  border-right-color:#167fa8;
+  border-bottom-color:#54b6d3;
+  border-radius:50%;
+  transform:translate(-50%,-58%);
+  box-shadow:0 0 0 9px rgba(255,255,255,.38),inset 0 0 28px rgba(22,127,168,.08);
+  animation:waa-loader-spin 5s linear infinite;
+}
+.loader>div:after{
+  content:"THE VOICE OF WAA  •  EST. 1923";
+  display:block;
+  margin-top:12px;
+  color:#52788a;
+  font-size:8px;
+  font-weight:800;
+  letter-spacing:.25em;
+  text-shadow:none;
+}
+.loader>div>b{
+  display:block;
+  font-weight:900;
+  line-height:1;
+  letter-spacing:.2em;
+  padding-left:.2em;
+  color:#105b7d;
+}
+.pulse{
+  width:210px;
+  height:30px;
+  margin:19px auto 0;
+  border:0;
+  border-bottom:2px solid rgba(22,127,168,.24);
+  background:linear-gradient(90deg,transparent,rgba(22,127,168,.09),transparent);
+  overflow:hidden;
+}
+.pulse:before{
+  left:-45%;
+  top:14px;
+  width:45%;
+  height:3px;
+  border-radius:8px;
+  background:linear-gradient(90deg,transparent,#167fa8,#62c6e2);
+  box-shadow:0 0 12px rgba(22,127,168,.7);
+  animation:pulse 1.15s ease-in-out infinite;
+}
+.pulse i{
+  left:50%;
+  top:2px;
+  width:46px;
+  height:25px;
+  border:0;
+  transform:translateX(-50%);
+  background:linear-gradient(135deg,transparent 0 42%,#167fa8 44% 48%,transparent 50% 100%);
+  filter:drop-shadow(0 0 5px rgba(22,127,168,.65));
+  clip-path:polygon(0 48%,25% 48%,39% 0,55% 100%,70% 48%,100% 48%,100% 58%,73% 58%,55% 100%,39% 17%,29% 58%,0 58%);
+  animation:waa-loader-beat 1.15s ease-in-out infinite;
+}
+@keyframes waa-loader-spin{to{transform:translate(-50%,-58%) rotate(360deg)}}
+@keyframes waa-loader-float{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes waa-loader-beat{0%,100%{opacity:.55;scale:.9 1}50%{opacity:1;scale:1.12 1}}
+@media(prefers-reduced-motion:reduce){
+  .loader>div,.loader>div:before,.pulse:before,.pulse i{animation:none!important}
+}
