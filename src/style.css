@@ -141,3 +141,16 @@
 .replying-to{display:flex;align-items:center;gap:5px;flex-wrap:wrap;color:#71838d;font-size:11px}
 .replying-to button{margin-left:auto;border:0;background:transparent;color:#167fa8;font-weight:700}
 @media(max-width:600px){.articlemodal{padding:22px 17px}.comment-thread.is-reply{margin-left:12px;padding-left:8px}}
+
+
+/* Calm, accessible tap treatment for the Read story control */
+.story-read,
+.story-read:hover,
+.story-read:focus,
+.story-read:focus-visible,
+.story-read:active{
+  outline:0!important;
+  box-shadow:none!important;
+  -webkit-tap-highlight-color:transparent;
+}
+.story-read:focus-visible{border-bottom-color:#267fa5}
