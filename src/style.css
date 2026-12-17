@@ -911,3 +911,64 @@ body.waa-dark #root footer#about{
 @media(prefers-reduced-motion:reduce){
   .loader>div,.loader>div:before,.pulse:before,.pulse i{animation:none!important}
 }
+
+
+/* Rainbow sound-wave loading animation */
+.loader{
+  background:
+    radial-gradient(circle at 50% 46%,rgba(255,255,255,.96) 0 15%,rgba(255,255,255,.25) 38%,transparent 62%),
+    linear-gradient(135deg,#fff7e8 0%,#e8f7ff 38%,#f5eaff 72%,#e8fff4 100%)!important;
+}
+.loader>div:before{
+  border:7px solid transparent!important;
+  background:
+    linear-gradient(#f8fcff,#f8fcff) padding-box,
+    conic-gradient(from 0deg,#ff3d67,#ff9f1c,#ffe14a,#35c875,#12b8d5,#536dfe,#b64bdf,#ff3d67) border-box!important;
+  box-shadow:0 0 0 10px rgba(255,255,255,.62),0 0 32px rgba(91,113,226,.22),inset 0 0 24px rgba(35,151,195,.08)!important;
+  animation:waa-loader-spin 5s linear infinite,waa-ring-glow 2s ease-in-out infinite alternate!important;
+}
+.loader>div>b{
+  color:#173f70!important;
+  background:linear-gradient(90deg,#ed3e63 0%,#f18a22 22%,#239b65 46%,#168fc2 68%,#7255d9 88%,#ed3e63 100%);
+  background-size:220% auto;
+  background-clip:text;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:waa-rainbow-text 3s linear infinite;
+}
+.loader>div:after{
+  color:#536d83!important;
+}
+.pulse{
+  position:relative;
+  width:230px!important;
+  height:38px!important;
+  border:0!important;
+  background:rgba(255,255,255,.5)!important;
+  border-radius:30px;
+  box-shadow:inset 0 1px 5px rgba(28,79,115,.08),0 5px 18px rgba(43,104,150,.10);
+  overflow:hidden;
+}
+.pulse:before{
+  content:""!important;
+  position:absolute!important;
+  inset:5px 8px!important;
+  left:8px!important;
+  top:5px!important;
+  width:calc(100% - 16px)!important;
+  height:28px!important;
+  border-radius:0!important;
+  background:linear-gradient(90deg,#ff456c 0%,#ff9b28 18%,#f4d83b 34%,#37c878 51%,#16b9d0 67%,#536dfe 83%,#bd4de0 100%)!important;
+  clip-path:polygon(0 48%,5% 48%,9% 30%,13% 68%,17% 12%,21% 88%,25% 42%,30% 42%,34% 5%,38% 95%,42% 35%,47% 55%,51% 18%,55% 82%,59% 40%,64% 40%,68% 8%,72% 92%,76% 35%,81% 58%,85% 20%,89% 80%,93% 43%,100% 43%,100% 57%,93% 57%,89% 100%,85% 40%,81% 78%,76% 55%,72% 100%,68% 22%,64% 54%,59% 54%,55% 96%,51% 32%,47% 69%,42% 49%,38% 100%,34% 15%,30% 56%,25% 56%,21% 100%,17% 24%,13% 80%,9% 42%,5% 60%,0 60%);
+  filter:drop-shadow(0 0 5px rgba(72,107,221,.38));
+  animation:waa-soundwave 1.05s ease-in-out infinite alternate!important;
+}
+.pulse i{
+  display:none!important;
+}
+@keyframes waa-rainbow-text{to{background-position:220% center}}
+@keyframes waa-ring-glow{from{filter:saturate(1);transform:translate(-50%,-58%) rotate(0deg)}to{filter:saturate(1.5) brightness(1.08);transform:translate(-50%,-58%) rotate(180deg)}}
+@keyframes waa-soundwave{0%{transform:scaleY(.48);opacity:.72}50%{transform:scaleY(1);opacity:1}100%{transform:scaleY(.62);opacity:.85}}
+@media(prefers-reduced-motion:reduce){
+  .loader>div>b,.loader>div:before,.pulse:before{animation:none!important}
+}
