@@ -2,3 +2,5 @@
 .adminpanel{background:#f1f9fd;border:1px solid #d7ebf4;border-radius:12px;padding:26px;margin:36px 0}.publishform{display:grid;gap:14px;max-width:760px}.publishform input,.publishform textarea,.publishform select{width:100%;min-width:0;padding:14px;border:1px solid #cbdde6;border-radius:6px;background:white;color:#18384a}.publishform textarea{min-height:100px;resize:vertical}.publishform button{justify-self:start;background:#167fa8;color:white;border:0;border-radius:5px;padding:14px 22px}.publishform button:disabled{opacity:.6}.filelabel{display:grid;gap:8px;color:#315d72;font-weight:600}.filelabel input{background:white}.adminpanel .sectiontop h2{font-size:34px}@media(max-width:600px){.adminpanel{padding:18px}.publishform button{width:100%}}
 
 .loginerror{background:#fff0f0;color:#a12626;border:1px solid #efc1c1;border-radius:6px;padding:11px 13px;font-size:14px;line-height:1.45}.login button:disabled{opacity:.65;cursor:wait}
+
+.publishfeedback{margin:0;padding:10px 12px;border-radius:6px;background:#e8f5fb;color:#174b65;font-size:14px;line-height:1.45;overflow-wrap:anywhere}.publishfeedback:empty{display:none}
