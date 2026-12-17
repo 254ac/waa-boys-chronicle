@@ -575,3 +575,32 @@ body.waa-dark .empty{background:#172b37;border-color:#36505d}
 .story:first-child .story-copy h3{font-size:27px}.story-copy h3{font-size:23px}
 footer{padding:32px 6%}.credits{text-align:left}
 }
+
+
+/* Vibrant Career Compass-inspired colours for the hero school seal */
+.hero .seal{
+  border:3px solid #fff;
+  background:
+    radial-gradient(circle, #fffdf5 0 42%, transparent 42.5%),
+    conic-gradient(from -18deg,
+      #e53935 0deg 58deg,
+      #f57c00 58deg 116deg,
+      #fdd835 116deg 174deg,
+      #43a047 174deg 232deg,
+      #039be5 232deg 290deg,
+      #7e57c2 290deg 360deg);
+  box-shadow:0 12px 34px rgba(20,55,72,.18),0 0 0 7px rgba(255,255,255,.72);
+}
+.hero .sealinner{
+  width:57%;
+  background:#fffdf5;
+  border:5px solid transparent;
+  background:
+    linear-gradient(#fffdf5,#fffdf5) padding-box,
+    conic-gradient(from 0deg,#e53935,#f57c00,#fdd835,#43a047,#039be5,#7e57c2,#e53935) border-box;
+  box-shadow:0 3px 16px rgba(24,53,66,.12);
+}
+.hero .sealinner small{color:#d84335}
+.hero .sealinner h2{color:#183b50}
+.hero .sealinner span{color:#1682aa}
+body.waa-dark .hero .sealinner{background:linear-gradient(#fffdf5,#fffdf5) padding-box,conic-gradient(from 0deg,#e53935,#f57c00,#fdd835,#43a047,#039be5,#7e57c2,#e53935) border-box}
